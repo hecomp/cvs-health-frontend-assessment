@@ -165,3 +165,14 @@ server {
 ---
 
 *Built for the CVS Health assessment using React Router, Vite, TypeScript, Tailwind, and Recharts.*
+
+## Login Page
+<img width="978" height="348" alt="Screenshot 2025-10-10 at 3 43 45 PM" src="https://github.com/user-attachments/assets/730d29ee-475b-45e8-bd2b-64642ae20bbf" />
+
+<img width="1043" height="375" alt="Screenshot 2025-10-10 at 3 45 14 PM" src="https://github.com/user-attachments/assets/2dac3ede-60d1-4cc6-b73a-eec6230e1e04" />
+
+## Top Drugs Analytics Page 
+<img width="1046" height="874" alt="Screenshot 2025-10-10 at 3 46 04 PM" src="https://github.com/user-attachments/assets/ade92ec0-219b-4547-adec-d87d05af434e" />
+
+<img width="1045" height="812" alt="Screenshot 2025-10-10 at 3 46 59 PM" src="https://github.com/user-attachments/assets/e0386eb5-2f8f-4ad8-b341-85ff5ee1129f" />
+
